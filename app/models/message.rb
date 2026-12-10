@@ -26,8 +26,8 @@ class Message < ApplicationRecord
   def file_size_within_limit
     return unless file.attached?
 
-    if file.blob.byte_size > 25.megabytes
-      errors.add(:file, "deve ter no máximo 25MB")
+    if file.blob.byte_size > 250.megabytes
+      errors.add(:file, "deve ter no máximo 250MB")
     end
   end
 

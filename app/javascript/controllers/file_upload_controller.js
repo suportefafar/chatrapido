@@ -1,6 +1,6 @@
 import { Controller } from "@hotwired/stimulus"
 
-const MAX_FILE_SIZE = 25 * 1024 * 1024 // 25MB
+const MAX_FILE_SIZE = 250 * 1024 * 1024 // 250MB
 
 export default class extends Controller {
   static targets = ["input", "preview", "filename", "filesize", "messageInput"]
@@ -14,7 +14,7 @@ export default class extends Controller {
     if (!file) return
 
     if (file.size > MAX_FILE_SIZE) {
-      alert("O arquivo excede o limite de 25MB.")
+      alert("O arquivo excede o limite de 250MB.")
       this.removeFile()
       return
     }
